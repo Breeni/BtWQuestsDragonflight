@@ -1,3 +1,7 @@
+# v12.16
+
+- Fixed coordinates for the Partially Destroyed Diary in the Ruby Life Pools quest chain
+
 # v12.15
 
 - Updated for 12.1.5
