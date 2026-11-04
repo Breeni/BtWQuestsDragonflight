@@ -1808,8 +1808,8 @@ Database:AddChain(Chain.TempChain16, {
             onClick = {
                 type = "coords",
                 mapID = 2022,
-                x = 23,
-                y = 60,
+                x = 0.232,
+                y = 0.605,
             },
         },
         {
